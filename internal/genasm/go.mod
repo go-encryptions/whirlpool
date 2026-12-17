@@ -1,9 +1,9 @@
 module github.com/go-encryptions/whirlpool/internal/genasm
 
-go 1.27.3
+go 1.27.5
 
 require (
-	github.com/go-asmgen/asmgen v0.33.0
+	github.com/go-asmgen/asmgen v0.34.0
 	github.com/spf13/cobra v1.10.2
 )
 
